@@ -266,6 +266,37 @@ div.languages-container {
   border-radius: 8px;
 }
 
+#certification-container {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 20px;
+}
+
+#certification-container .certification {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background-color: var(--fundo-principal);
+  padding: 10px;
+  border-radius: 8px;
+  border-left: 5px solid var(--destaque-inverso);
+  transition: border-color 0.5s, border-width 0.5s;
+}
+
+#certification-container .certification:hover {
+  border-color: var(--destaque);
+  border-left-width: 15px;
+  cursor: pointer;
+}
+
+#certification-container .foto {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
 footer {
   background-color: var(--destaque);
   color: var(--texto-inverso);
@@ -283,7 +314,7 @@ footer a:hover {
   color: var(--destaque-inverso);
 }
 
-@media screen and (min-width: 640px) {
+@media screen and (min-width: 768px) {
   main {
     grid-template-columns: auto 300px 1fr auto;
   }
