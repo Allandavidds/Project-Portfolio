@@ -86,7 +86,7 @@ section#ficha {
   grid-column: 2;
 }
 
-section#ficha img.foto {
+section#ficha img.foto-inicio {
   width: 200px;
   aspect-ratio: 1/1;
   object-fit: cover;
@@ -258,7 +258,7 @@ div.languages-container {
   cursor: pointer;
 }
 
-#projeto-container .foto {
+.foto {
   width: 100%;
   aspect-ratio: 16/9;
   object-fit: cover;
@@ -287,14 +287,6 @@ div.languages-container {
   border-color: var(--destaque);
   border-left-width: 15px;
   cursor: pointer;
-}
-
-#certification-container .foto {
-  width: 100%;
-  aspect-ratio: 16/9;
-  object-fit: cover;
-  overflow: hidden;
-  border-radius: 8px;
 }
 
 footer {
@@ -344,6 +336,21 @@ footer a:hover {
   }
 
   #projeto-container .foto {
+    aspect-ratio: 1/1;
+    max-width: 20%;
+    max-height: 200px;
+  }
+
+  #certification-container .certification {
+    flex-direction: row-reverse;
+    justify-content: space-between;
+  }
+
+  #certification-container .certification-info {
+    max-width: 80%;
+  }
+
+  #certification-container .foto {
     aspect-ratio: 1/1;
     max-width: 20%;
     max-height: 200px;
